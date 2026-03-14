@@ -1,0 +1,20 @@
+{
+  "Group": "shehz",
+  "Name": "MithrilWorld",
+  "Version": "1.0.0",
+  "Description": "Adds a new Mithril world containing Mithril Ore & Storm Leather",
+  "Authors": [
+    {
+      "Name": "shehz",
+      "Email": "",
+      "Url": ""
+    }
+  ],
+  "Website": "",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}

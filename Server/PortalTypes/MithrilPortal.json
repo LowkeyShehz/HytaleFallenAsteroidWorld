@@ -1,0 +1,11 @@
+{
+  "InstanceId": "Wgen2",
+  "Description": {
+    "DisplayName": "Fallen Asteroids",
+    "FlavorText": "A world hit by Mithril asteroid",
+    "SplashImage": "DefaultArtwork.png",
+    "Tips": [
+      "Dig straight down"
+    ]
+  }
+}

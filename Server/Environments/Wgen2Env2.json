@@ -1,0 +1,148 @@
+{
+  "WeatherForecasts": {
+    "0": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "1": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "2": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "3": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "4": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "5": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "6": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "7": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "8": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "10": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "11": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "9": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "14": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "15": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "23": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "22": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "12": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "13": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "16": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "17": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "18": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "19": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "20": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ],
+    "21": [
+      {
+        "WeatherId": "MithrilWeather",
+        "Weight": 95
+      }
+    ]
+  }
+}

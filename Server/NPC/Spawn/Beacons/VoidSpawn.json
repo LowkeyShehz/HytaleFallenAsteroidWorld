@@ -1,0 +1,24 @@
+{
+  "Environments": [
+    "Wgen2Env2"
+  ],
+  "NPCs": [
+    {
+      "Weight": 100,
+      "Id": "Eye_Void1"
+    }
+  ],
+  "SpawnAfterGameTimeRange": [
+    "PT4S",
+    "PT6S"
+  ],
+  "MinDistanceFromPlayer": 3,
+  "MaxSpawnedNPCs": 3,
+  "ConcurrentSpawnsRange": [
+    1,
+    1
+  ],
+  "BeaconRadius": 50,
+  "TargetDistanceFromPlayer": 25,
+  "SpawnRadius": 3
+}
